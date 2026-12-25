@@ -42,6 +42,8 @@ h1, h2 { font-family: var(--head); font-weight: 400; margin: 0; letter-spacing: 
 .top { display: flex; align-items: center; gap: 10px; padding: 10px 16px; flex: none; }
 .top h1 { font-size: 34px; line-height: 1; color: var(--berry); -webkit-text-stroke: 1.5px var(--ink); paint-order: stroke fill; text-shadow: 3px 3px 0 var(--ink); }
 .top h1.sub { font-size: 26px; }
+.logo { width: 52px; height: 52px; flex: none; margin: -4px -4px -4px -6px; }
+.welcome-logo { width: 200px; height: 200px; animation: wobble 2.6s ease-in-out infinite; }
 .top-act { margin-left: auto; display: flex; gap: 8px; }
 .iconbtn { width: 44px; height: 44px; border-radius: 50%; border: 3px solid var(--ink); background: var(--paper); box-shadow: var(--sh-s); display: grid; place-items: center; padding: 0; }
 .iconbtn svg { width: 22px; height: 22px; }

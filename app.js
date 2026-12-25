@@ -276,7 +276,7 @@ function ingsView() {
 }
 
 function welcome() {
-  return `<section class="welcome">${glassSvg([], false, true)}<p>Valitse resepti listasta tai sekoita uusi.</p><button class="btn primary" data-act="new">Uusi resepti</button></section>`;
+  return `<section class="welcome"><img class="welcome-logo" src="icons/logo.png" alt="" width="200" height="200"><p>Valitse resepti listasta tai sekoita uusi.</p><button class="btn primary" data-act="new">Uusi resepti</button></section>`;
 }
 
 function header() {
@@ -284,6 +284,7 @@ function header() {
   const title = { list: 'Smoothiet', edit: ui.draft?.id ? 'Muokkaa' : 'Uusi resepti', view: 'Resepti', ings: 'Ainekset' }[ui.view];
   return `<header class="top">
     ${back ? `<button class="iconbtn" data-act="back" aria-label="Takaisin"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>` : ''}
+    ${back ? '' : `<img class="logo" src="icons/logo.png" alt="" width="52" height="52">`}
     <h1 class="${back ? 'sub' : ''}">${wide() ? 'Smoothiet' : title}</h1>
     <nav class="top-act">
       ${ui.view !== 'ings' ? `<button class="btn small ghost" data-act="ings">Ainekset</button>` : ''}
